@@ -1,0 +1,5 @@
+{
+  "name": "João Mota IA",
+  "description": "A sophisticated, real-time chat interface powered by Google's Gemini API. Features streaming responses, chat history, and a modern, responsive UI designed for seamless AI interaction.",
+  "requestFramePermissions": []
+}
